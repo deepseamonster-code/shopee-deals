@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/shopee-deals/static/css/main.e6c13ad2.css",
+    "main.js": "/shopee-deals/static/js/main.42a5dd5c.js",
+    "static/js/453.c6c71130.chunk.js": "/shopee-deals/static/js/453.c6c71130.chunk.js",
+    "index.html": "/shopee-deals/index.html",
+    "main.e6c13ad2.css.map": "/shopee-deals/static/css/main.e6c13ad2.css.map",
+    "main.42a5dd5c.js.map": "/shopee-deals/static/js/main.42a5dd5c.js.map",
+    "453.c6c71130.chunk.js.map": "/shopee-deals/static/js/453.c6c71130.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.42a5dd5c.js"
+  ]
+}
